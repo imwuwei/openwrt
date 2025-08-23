@@ -5,7 +5,7 @@
 
 / {
 	compatible = "dituibao,awf-m3", "ralink,mt7620a-soc";
-	model = "awf-m3";
+	model = "AWF-M3";
 
 	aliases {
 		led-boot = &led_power;
@@ -100,7 +100,7 @@
 
 	mtd-mac-address = <&factory 0x28>;
 
-	mediatek,portmap = "llllw";
+	mediatek,portmap = "lllll";
 };
 
 &wmac {
