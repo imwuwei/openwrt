@@ -18,6 +18,17 @@ define Build/elecom-header
 		--owner=0 --group=0 -f $@ -C $(KDIR) v_0.0.0.bin v_0.0.0.md5
 endef
 
+define Device/dituibao_awf-m3
+  SOC := mt7620a
+  IMAGE_SIZE := 15808k
+  DEVICE_VENDOR := DITUIBAO
+  DEVICE_MODEL := AWF-M3
+  DEVICE_PACKAGES := usbutils pciutils kmod-usb2 kmod-usb-ohci uboot-envtools uqmi \
+  kmod-usb-serial kmod-usb-serial-option kmod-usb-serial-wwan \
+  SUPPORTED_DEVICES += awf-m3
+endef
+TARGET_DEVICES += dituibao_awf-m3
+
 define Device/aigale_ai-br100
   SOC := mt7620a
   IMAGE_SIZE := 7936k

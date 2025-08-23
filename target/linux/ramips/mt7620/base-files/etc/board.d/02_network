@@ -15,6 +15,7 @@ ramips_setup_interfaces()
 	dlink,dwr-921-c1|\
 	dlink,dwr-922-e2|\
 	dovado,tiny-ac|\
+	dituibao,awf-m3|\
 	hongdian,h8922-v30|\
 	ohyeah,oy-0001|\
 	phicomm,psg1208|\
@@ -406,6 +407,7 @@ ramips_setup_macs()
 	lenovo,newifi-y1|\
 	lenovo,newifi-y1s|\
 	ohyeah,oy-0001|\
+	dituibao,awf-m3|\
 	wavlink,wl-wn530hg4|\
 	wevo,air-duo|\
 	youku,x2|\
