@@ -212,8 +212,10 @@ define Device/dituibao_awf-m3
   IMAGE_SIZE := 15808k
   DEVICE_VENDOR := DITUIBAO
   DEVICE_MODEL := AWF-M3
-  DEVICE_PACKAGES := usbutils pciutils kmod-usb2 kmod-usb-ohci uboot-envtools uqmi \
-  kmod-usb-serial kmod-usb-serial-option kmod-usb-serial-wwan
+  DEVICE_PACKAGES := kmod-usb2 kmod-usb-ohci uboot-envtools uqmi kmod-usb-serial \
+  kmod-usb-serial-option kmod-usb-serial-wwan kmod-sdhci kmod-sdhci-mt7620 \
+  kmod-fs-ext4 kmod-fs-vfat block-mount e2fsprogs fdisk usbutils pciutils \
+  luci-app-disks luci-proto-qmi luci-app-mounted
   SUPPORTED_DEVICES += awf-m3
 endef
 TARGET_DEVICES += dituibao_awf-m3
